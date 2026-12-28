@@ -6,6 +6,9 @@ The purpose of this project was to investigate how fluorescein concentration and
 
 I used Python for data preprocessing, statistical calculations, visualisation and linear regression. Additionally, I performed the same statistical calculations using R to compare the results obtained from both programming languages.
 
+You can check it here.
+[Open Jupyter Notebook](./fluorescence_analysis.ipynb)
+
 ## Tools Used
 
 Python:
